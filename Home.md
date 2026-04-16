@@ -1,4 +1,4 @@
-This is a WhatsApp Desktop for Windows Parser! It preferably uses as input the databases deciphered by the tool ZapixDesk.
+This is a WhatsApp Desktop for Windows Parser! It preferably uses as input the databases deciphered by the tool [ZapixDesk](https://medium.com/@alberto.magno/whatsapp-desktop-and-web-live-forensics-4n6-233f640e9fb3).
 
 Command line: python WhatsAppDesktopParser.py -i D:\m123-26\messages.dec.db .
 
